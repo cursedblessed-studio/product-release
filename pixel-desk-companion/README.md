@@ -2,7 +2,7 @@
 
 Wallpaper hidup bergaya pixel art dan widget desktop modular untuk Windows. Dibuat oleh **Cursed Blessed Studio**.
 
-🌐 **Website resmi:** https://official-website.cursedblessedstudio.workers.dev/#kirim-ulang
+🌐 **Website resmi:** [https://official-website.cursedblessedstudio.workers.dev/#products]
 
 ![Banner PixelDesk Companion](screenshots/banner.png)
 
