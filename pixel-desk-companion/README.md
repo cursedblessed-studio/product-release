@@ -1,80 +1,139 @@
+<div align="center">
+
 # PixelDesk Companion
 
-Wallpaper hidup bergaya pixel art dan widget desktop modular untuk Windows. Dibuat oleh **Cursed Blessed Studio**.
+**Wallpaper hidup bergaya pixel art dan widget desktop modular untuk Windows.**
 
-🌐 **Website resmi:** [https://official-website.cursedblessedstudio.workers.dev/#products]
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6?style=flat-square&logo=windows&logoColor=white)](#kebutuhan-sistem)
+[![Versi](https://img.shields.io/badge/versi-1.2.0-8A2BE2?style=flat-square)](../../releases)
+[![Edisi](https://img.shields.io/badge/edisi-Free%20%7C%20PRO-success?style=flat-square)](#edisi)
+[![Bahasa](https://img.shields.io/badge/bahasa-ID%20%7C%20EN-orange?style=flat-square)](#fitur-utama)
+
+[**Unduh**](../../releases) · [**Website Resmi**](https://official-website.cursedblessedstudio.workers.dev/#products) · [**Bantuan**](#bantuan)
 
 ![Banner PixelDesk Companion](screenshots/banner.png)
 
-## Isi Repo Ini
+</div>
 
-Repo ini hanya berisi file rilis, bukan source code.
+---
+
+## Daftar Isi
+
+- [Tentang](#tentang)
+- [Fitur Utama](#fitur-utama)
+- [Edisi](#edisi)
+- [Screenshot](#screenshot)
+- [Instalasi](#instalasi)
+- [Kebutuhan Sistem](#kebutuhan-sistem)
+- [Riwayat Versi](#riwayat-versi)
+- [Isi Repositori](#isi-repositori)
+- [Bantuan](#bantuan)
+
+---
+
+## Tentang
+
+**PixelDesk Companion** mengubah desktop Windows Anda menjadi ruangan pixel art yang hidup. Nikmati wallpaper animasi dengan berbagai tema, widget yang dapat diatur sesuai kebutuhan, hewan peliharaan virtual yang menemani Anda bekerja, hingga permainan Tetris bergaya retro—semuanya langsung dari desktop.
+
+Dikembangkan oleh **Cursed Blessed Studio**.
+
+## Fitur Utama
+
+| | Fitur | Deskripsi |
+|:-:|---|---|
+| 🎨 | **Live Wallpaper Pixel Art** | 6 tema animasi: Kamar Kerja *(default)*, Musim Hujan, Musim Panas, Musim Salju, Sakura Jepang, dan Natal. |
+| 🧩 | **Widget Desktop Modular** | Widget dapat dipindahkan secara bebas dan dikunci agar posisinya tetap. |
+| 🐾 | **Pet Friendly & Rumah Pet** | Hewan peliharaan virtual yang tinggal di desktop—dapat diberi makan, diajak bermain, dan memiliki rumah sendiri. |
+| 🎮 | **Pixel Tetris** | 10 level permainan. Level 1–3 gratis, level 4–10 tersedia di PRO Edition. |
+| 🔒 | **Lock Screen** | Layar kunci bertema pixel art. |
+| 🌐 | **Dukungan Dua Bahasa** | Bahasa Indonesia dan English. |
+
+## Edisi
+
+| Fitur | FREE | PRO |
+|---|:-:|:-:|
+| Live wallpaper (6 tema) | ✅ | ✅ |
+| Widget desktop modular | ✅ | ✅ |
+| Pet & Rumah Pet | ✅ | ✅ |
+| Lock screen | ✅ | ✅ |
+| Pixel Tetris level 1–3 | ✅ | ✅ |
+| Pixel Tetris level 4–10 | — | ✅ |
+
+> [!TIP]
+> Informasi harga dan cara upgrade ke PRO Edition tersedia di [website resmi](https://official-website.cursedblessedstudio.workers.dev/#products).
+
+## Screenshot
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="screenshots/01-work-room.png" alt="Tema Kamar Kerja"><br>
+      <sub><b>Tema Kamar Kerja</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="screenshots/02-sakura.png" alt="Tema Sakura Jepang"><br>
+      <sub><b>Tema Sakura Jepang</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="screenshots/03-pet.png" alt="Pet dan rumahnya"><br>
+      <sub><b>Pet & Rumah Pet</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="screenshots/04-tetris.png" alt="Pixel Tetris"><br>
+      <sub><b>Pixel Tetris</b></sub>
+    </td>
+  </tr>
+</table>
+
+## Instalasi
+
+1. Unduh **`PixelDesk Companion Setup <versi>.exe`** dari halaman [Releases](../../releases) atau melalui [website resmi](https://official-website.cursedblessedstudio.workers.dev/#products).
+2. Jalankan installer, lalu ikuti petunjuk di layar. Lokasi folder instalasi dapat disesuaikan.
+3. Setelah selesai, shortcut akan otomatis dibuat di **Desktop** dan **Start Menu**.
+
+> [!NOTE]
+> Windows SmartScreen mungkin menampilkan peringatan *"Unknown publisher"* karena installer belum memiliki tanda tangan digital. Hal ini wajar—klik **More info**, lalu pilih **Run anyway** untuk melanjutkan instalasi.
+
+## Kebutuhan Sistem
+
+| Komponen | Spesifikasi |
+|---|---|
+| Sistem Operasi | Windows 10 / Windows 11 (64-bit) |
+| Ruang Penyimpanan | ± 300 MB |
+| Dependensi Tambahan | Tidak diperlukan — installer sudah mencakup semua yang dibutuhkan |
+
+## Riwayat Versi
+
+| Versi | Tanggal Rilis | Catatan |
+|---|---|---|
+| **1.2.0** *(terbaru)* | _TBA_ | Edisi Freemium, 6 tema wallpaper, widget modular, Pet & Rumah Pet, dan Pixel Tetris. |
+| 1.1.0 | _TBA_ | _TBA_ |
+| 1.0.0 | _TBA_ | Rilis perdana. |
+
+Catatan rilis selengkapnya tersedia di halaman [Releases](../../releases).
+
+## Isi Repositori
+
+Repositori ini **hanya berisi file rilis** dan tidak menyertakan source code.
 
 | File | Keterangan |
 |---|---|
 | `PixelDesk Companion Setup <versi>.exe` | Installer Windows (NSIS) |
-| `README.md` | Dokumen ini |
-| `screenshots/` | Tangkapan layar yang dipakai di README |
-
-## Tentang Aplikasi
-
-PixelDesk Companion mengubah desktop menjadi ruangan pixel art yang hidup. Di dalamnya ada widget yang bisa digeser dan dikunci posisinya, hewan peliharaan (pet) lengkap dengan rumahnya, dan permainan Tetris bertema pixel.
-
-### Fitur
-
-- **Live wallpaper pixel art** dengan 6 tema: Kamar Kerja (default), Musim Hujan, Musim Panas, Musim Salju, Sakura Jepang, dan Natal.
-- **Widget desktop modular.** Widget bisa digeser bebas dan dikunci supaya posisinya tidak berubah.
-- **Pet Friendly & Rumah Pet.** Pet tinggal di desktop, bisa diberi makan, diajak bermain, dan punya rumah sendiri.
-- **Pixel Tetris** dengan 10 level. Level 1–3 gratis, level 4–10 khusus PRO Edition.
-- **Lock screen** bertema pixel.
-- **Dua bahasa:** Indonesia dan English.
-
-### Edisi
-
-| Edisi | Isi |
-|---|---|
-| FREE | Fitur dasar, tema, pet, dan Tetris level 1–3 |
-| PRO | Semua fitur FREE, ditambah Tetris level 4–10 |
-
-Detail harga dan cara upgrade ada di [website resmi](https://official-website.cursedblessedstudio.workers.dev/#kirim-ulang).
-
-## Screenshot
-
-| | |
-|---|---|
-| ![Kamar Kerja](screenshots/01-work-room.png) | ![Sakura](screenshots/02-sakura.png) |
-| Tema Kamar Kerja | Tema Sakura Jepang |
-| ![Pet](screenshots/03-pet.png) | ![Tetris](screenshots/04-tetris.png) |
-| Pet dan rumahnya | Pixel Tetris |
-
-## Instalasi
-
-1. Unduh `PixelDesk Companion Setup <versi>.exe` dari halaman [Releases](../../releases) atau dari website resmi.
-2. Jalankan installer. Folder instalasi bisa diganti.
-3. Shortcut dibuat otomatis di Desktop dan Start Menu.
-
-### Kebutuhan Sistem
-
-- Windows 10 atau 11 (64-bit)
-- Ruang disk sekitar 300 MB
-- Tidak perlu install Rust, MinGW, atau Visual Studio Build Tools
-
-> Windows SmartScreen bisa menampilkan peringatan "Unknown publisher" karena installer belum ditandatangani. Klik **More info**, lalu **Run anyway**.
-
-## Riwayat Versi
-
-| Versi | Tanggal | Perubahan |
-|---|---|---|
-| **1.2.0** | _isi tanggal rilis_ | Rilis saat ini. Edisi Freemium, 6 tema wallpaper, widget modular, pet dan rumah pet, Pixel Tetris. |
-| 1.1.0 | _isi_ | _isi catatan rilis_ |
-| 1.0.0 | _isi_ | Rilis pertama. |
-
-Daftar lengkap ada di halaman [Releases](../../releases).
+| `README.md` | Dokumentasi produk |
+| `screenshots/` | Aset gambar untuk dokumentasi |
 
 ## Bantuan
 
-Kunjungi [website resmi](https://official-website.cursedblessedstudio.workers.dev/#kirim-ulang) untuk bantuan, pengiriman ulang, dan kontak.
+Butuh bantuan, pengiriman ulang lisensi, atau ingin menghubungi kami? Kunjungi [halaman bantuan di website resmi](https://official-website.cursedblessedstudio.workers.dev/#kirim-ulang).
 
 ---
 
-© Cursed Blessed Studio. Seluruh hak dilindungi.
+<div align="center">
+
+**© Cursed Blessed Studio.** Seluruh hak dilindungi.
+
+<sub>PixelDesk Companion adalah perangkat lunak berpemilik. Dilarang mendistribusikan ulang tanpa izin tertulis.</sub>
+
+</div>
